@@ -7,7 +7,7 @@ var energyUpgs = {
 	},
 	1: {
 		title: "Chargers",
-		display() { return "Increase the Energy exponent by "+format(tmp.en.upgs[1].gainPer)+"." },
+		display() { return "Increase the Energy exponent by "+format(tmp.en.upgs[1000].gainPer)+"." },
 		cost(x) { 
 			if (tmp.sup) x = x.sub(tmp.sup.upgs[3].eff||0).sub(tmp.sup.upgs[6].eff||0);
 			if (x.lte(0)) return new Decimal(1);
